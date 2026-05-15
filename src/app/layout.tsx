@@ -31,15 +31,22 @@ export default function RootLayout({
           <div className="container">
             <header className="header">
               <div className="logo">
-                Mega<span>DEX</span>
+                MEGA <span>DEX</span>
+                <div style={{ marginLeft: '10px', padding: '2px 8px', background: 'rgba(236, 232, 232, 0.1)', border: '1px solid var(--border-color)', borderRadius: '4px', fontSize: '0.65rem', color: 'var(--text-secondary)', letterSpacing: '1px' }}>
+                  REAL-TIME ENGINE
+                </div>
               </div>
-              <nav style={{ display: 'flex', gap: '15px', alignItems: 'center' }}>
+              <nav style={{ display: 'flex', gap: '25px', alignItems: 'center' }}>
+                <div style={{ textAlign: 'right', borderRight: '1px solid var(--border-color)', paddingRight: '20px' }}>
+                  <div style={{ fontSize: '0.7rem', color: 'var(--text-secondary)', textTransform: 'uppercase' }}>Network Status</div>
+                  <div style={{ fontSize: '0.8rem', color: 'var(--neon-green)', fontWeight: 'bold' }}>● 10ms Block Time</div>
+                </div>
                 <a 
                   href="https://testnet.megaeth.com" 
                   target="_blank" 
                   rel="noopener noreferrer"
                   className="btn-primary"
-                  style={{ borderColor: 'var(--text-secondary)', color: 'var(--text-secondary)', textDecoration: 'none' }}
+                  style={{ borderColor: 'var(--text-secondary)', color: 'var(--text-secondary)', textDecoration: 'none', fontSize: '0.75rem' }}
                 >
                   Faucet (Get ETH)
                 </a>
